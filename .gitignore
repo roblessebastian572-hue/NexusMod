@@ -1,0 +1,19 @@
+# Keep GitHub repository strictly free of closed-source code, build tools, PC paths, and binaries
+# (All releases are distributed as obfuscated JARs via GitHub Releases)
+/*.jar
+nexus_base/
+addons/
+backup/
+_build_tools/
+build.gradle
+MOD_LINKS.md
+*.class
+
+# Gradle / IDE / OS temp files
+.gradle/
+build/
+.idea/
+*.iml
+.vscode/
+Thumbs.db
+.DS_Store
